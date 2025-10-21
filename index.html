@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Learnify — Courses</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Learnify</h1>
+      <nav class="nav">
+        <a href="index.html" class="nav-link active">Courses</a>
+        <a href="#" class="nav-link">My Progress</a>
+        <a href="#" class="nav-link">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Discover courses to level up your skills</h2>
+      <p>Filter, browse, and start learning — all in one place.</p>
+
+      <div class="search-row">
+        <input id="searchInput" type="search" placeholder="Search courses..." />
+        <select id="categoryFilter">
+          <option value="">All categories</option>
+          <option value="web">Web Development</option>
+          <option value="ml">Machine Learning</option>
+          <option value="design">Design</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="coursesGrid" class="courses-grid">
+      <!-- Course cards injected by script.js -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Learnify • Built for CodTech </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // initialize listing page
+    if (typeof initCourseList === 'function') initCourseList();
+  </script>
+</body>
+</html>
